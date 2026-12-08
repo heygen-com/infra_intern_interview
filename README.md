@@ -9,7 +9,7 @@ You work at a company that uses GPU VMs from three cloud providers:
 
 Each provider has a different API design and protocol. Your job is to build a **unified CLI tool** that abstracts away these differences.
 
-## Time: 1 - 1.5 hours
+## Time: 1 hour
 
 You may use any programming language, libraries, AI tools, and internet resources.
 
